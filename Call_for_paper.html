@@ -239,7 +239,44 @@
                     Committees
                 </a>
 
-                <!-- Registration -->
+                                <!-- Programs Dropdown -->
+                <div class="relative group">
+                    <button type="button" class="flex items-center gap-1.5 whitespace-nowrap
+                               text-gray-700 hover:text-blue-600
+                               transition-colors font-medium py-3">
+                        Programs
+                        <svg class="h-4 w-4 transition-transform duration-200
+                                group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+
+                    <div class="absolute left-0 top-full pt-1 w-56
+                            opacity-0 invisible translate-y-1
+                            group-hover:opacity-100 group-hover:visible
+                            group-hover:translate-y-0
+                            group-focus-within:opacity-100
+                            group-focus-within:visible
+                            group-focus-within:translate-y-0
+                            transition-all duration-200">
+
+                        <div class="bg-white shadow-xl rounded-xl py-2
+                                border border-gray-100 overflow-hidden">
+
+                            <a href="keynote.html" class="flex items-center gap-3 px-4 py-3
+                                  text-sm text-gray-700 hover:bg-blue-50
+                                  hover:text-blue-700 transition-colors">
+                                <i class="fas fa-microphone w-4 text-blue-600"></i>
+                                Keynotes
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+<!-- Registration -->
                 <a href="registration.html" class="whitespace-nowrap text-gray-700 hover:text-blue-600
                       transition-colors font-medium">
                     Registration
@@ -341,7 +378,22 @@
                     Committees
                 </a>
 
-                <!-- Registration -->
+                                <!-- Mobile Programs Links -->
+                <div class="pt-2 mt-2 border-t border-gray-100">
+                    <p class="px-4 py-2 text-xs font-bold uppercase
+                          tracking-wider text-gray-400">
+                        Programs
+                    </p>
+                    <a href="keynote.html" class="flex items-center gap-3 rounded-lg px-4 py-3
+                          text-gray-700 hover:text-blue-700 hover:bg-blue-50
+                          transition-colors">
+                        <i class="fas fa-microphone w-5 text-center text-gray-400"></i>
+                        Keynotes
+                        <i class="fas fa-arrow-right ml-auto text-sm"></i>
+                    </a>
+                </div>
+
+<!-- Registration -->
                 <a href="registration.html" class="flex items-center gap-3 rounded-lg px-4 py-3
                       text-gray-700 hover:text-blue-700 hover:bg-blue-50
                       transition-colors">
@@ -492,6 +544,7 @@
                     <li><a href="index.html#about" class="text-gray-400 hover:text-white transition">About</a></li>
                     <li><a href="index.html#committees" class="text-gray-400 hover:text-white transition">Committees</a>
                     </li>
+                    <li><a href="keynote.html" class="text-gray-400 hover:text-white transition">Keynotes</a></li>
                     <li><a href="index.html#speakers" class="text-gray-400 hover:text-white transition">Speakers</a>
                     </li>
                     <li><a href="index.html#registration"

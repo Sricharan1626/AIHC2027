@@ -7,6 +7,46 @@
      */
     const SEARCH_INDEX = [
   {
+      "page": "Keynotes",
+      "url": "keynote.html",
+      "title": "AIHC 2027 Keynote Speakers",
+      "category": "Programs",
+      "text": "Distinguished Keynote Speakers at AIHC 2027 International Conference on AI in Healthcare: Dr. Utso Guha Roy, Dr. Kunal Mankodiya, Dr. Mayuri Mehta, Prof. Ketan Kotecha. Covering Agentic AI for Hospitals and Laboratories, Use-Inspired AI-Enabled Smart Wearables, Medical Imaging to Agentic AI, and Recent Innovation in AI (Neuro-symbolic AI).",
+      "keywords": "Keynote Speakers Keynotes Program Programs Distinguished Speakers Utso Guha Roy Kunal Mankodiya Mayuri Mehta Ketan Kotecha"
+  },
+  {
+      "page": "Keynotes",
+      "url": "keynote.html",
+      "title": "Keynote Speaker: Dr. Utso Guha Roy",
+      "category": "Programs",
+      "text": "Dr. Utso Guha Roy \u2014 Consultant Pathologist, Theism Diagnostics; Co-Founder and Director, UDGAM AI Pvt Ltd, Kolkata, India. Talk: AI That Acts: What Agentic AI Means for Hospitals and Laboratories. Computational pathology, generative and agentic AI in healthcare, ISO/IEC 42001:2023.",
+      "keywords": "Utso Guha Roy Keynote Speaker Agentic AI Pathology Hospitals Laboratories ISO 42001 Theism Diagnostics UDGAM"
+  },
+  {
+      "page": "Keynotes",
+      "url": "keynote.html",
+      "title": "Keynote Speaker: Dr. Kunal Mankodiya",
+      "category": "Programs",
+      "text": "Dr. Kunal Mankodiya \u2014 Professor, Biomedical Engineering; Director, Wearable Biosensing Lab, University of Rhode Island, USA. Talk: Designing Use-Inspired, AI-Enabled Smart Wearables for Clinical Applications. Smart wearables, NeoTex, Minder, continuous physiological biomarkers, digital health.",
+      "keywords": "Kunal Mankodiya Keynote Speaker Smart Wearables Biosensing Rhode Island NeoTex Minder e-textile Digital Health"
+  },
+  {
+      "page": "Keynotes",
+      "url": "keynote.html",
+      "title": "Keynote Speaker: Dr. Mayuri Mehta",
+      "category": "Programs",
+      "text": "Dr. Mayuri Mehta \u2014 Professor and Head, Department of Computer Engineering, Sarvajanik College of Engineering and Technology (SCET), Surat, Gujarat, India. Talk: From Medical Imaging to Agentic AI: Emerging Frontiers in Intelligent Healthcare. Medical image segmentation, multimodal diagnostic reasoning, Generative AI.",
+      "keywords": "Mayuri Mehta Keynote Speaker Medical Imaging Agentic AI SCET Multimodal Reasoning Generative AI Diagnostics"
+  },
+  {
+      "page": "Keynotes",
+      "url": "keynote.html",
+      "title": "Keynote Speaker: Prof. Ketan Kotecha",
+      "category": "Programs",
+      "text": "Prof. Ketan Kotecha — Dean & Director, Symbiosis Institute of Technology, Pune, India. Talk: Recent Innovation in AI. Neuro-symbolic AI combining neural networks with symbolic reasoning, logic, and domain knowledge for trusted, explainable healthcare AI.",
+      "keywords": "Ketan Kotecha Keynote Speaker Recent Innovation in AI Neuro-symbolic AI SIT Pune Symbiosis Explainable AI XAI"
+  },
+  {
     "page": "Home",
     "url": "index.html#home",
     "title": "AIHC 2027 — International Conference on AI in Healthcare",
