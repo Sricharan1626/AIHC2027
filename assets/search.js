@@ -7,6 +7,14 @@
      */
     const SEARCH_INDEX = [
   {
+      "page": "Preliminary Talks",
+      "url": "priliminary.html",
+      "title": "Preliminary Talk: Dr. I. Balakrishna",
+      "category": "Programs",
+      "text": "Dr. I. Balakrishna — Joint Director / Scientist (Group-A), Electronic Design Center (R&D), MeitY, Government of India. Talk: Artificial Intelligence in Healthcare: India's Digital Innovation Journey, Opportunities and Future Directions.",
+      "keywords": "Preliminary Talks Pre-Conference Invited Speaker Balakrishna MeitY India Digital Innovation Program Programs"
+  },
+  {
       "page": "Keynotes",
       "url": "keynote.html",
       "title": "AIHC 2027 Keynote Speakers",
