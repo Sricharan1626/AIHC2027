@@ -11,8 +11,8 @@
       "url": "keynote.html",
       "title": "AIHC 2027 Keynote Speakers",
       "category": "Programs",
-      "text": "Distinguished Keynote Speakers at AIHC 2027 International Conference on AI in Healthcare: Dr. Utso Guha Roy, Dr. Kunal Mankodiya, Dr. Mayuri Mehta, Prof. Ketan Kotecha. Covering Agentic AI for Hospitals and Laboratories, Use-Inspired AI-Enabled Smart Wearables, Medical Imaging to Agentic AI, and Recent Innovation in AI (Neuro-symbolic AI).",
-      "keywords": "Keynote Speakers Keynotes Program Programs Distinguished Speakers Utso Guha Roy Kunal Mankodiya Mayuri Mehta Ketan Kotecha"
+      "text": "Distinguished Keynote Speakers at AIHC 2027 International Conference on AI in Healthcare: Dr. Utso Guha Roy, Dr. Kunal Mankodiya, Dr. Mayuri Mehta, Prof. Ketan Kotecha, Prof. Jagdish Chand Bansal, Prof. Vetrimurugan Elumalai, Dr. I. Balakrishna. Covering Agentic AI for Hospitals and Laboratories, Use-Inspired AI-Enabled Smart Wearables, Medical Imaging to Agentic AI, Recent Innovation in AI (Neuro-symbolic AI), Drone Swarm, AI-Driven Medical Hydrology, and India's Digital Innovation Journey in Healthcare AI.",
+      "keywords": "Keynote Speakers Keynotes Program Programs Distinguished Speakers Utso Guha Roy Kunal Mankodiya Mayuri Mehta Ketan Kotecha Jagdish Chand Bansal Vetrimurugan Elumalai Balakrishna"
   },
   {
       "page": "Keynotes",
@@ -45,6 +45,30 @@
       "category": "Programs",
       "text": "Prof. Ketan Kotecha — Dean & Director, Symbiosis Institute of Technology, Pune, India. Talk: Recent Innovation in AI. Neuro-symbolic AI combining neural networks with symbolic reasoning, logic, and domain knowledge for trusted, explainable healthcare AI.",
       "keywords": "Ketan Kotecha Keynote Speaker Recent Innovation in AI Neuro-symbolic AI SIT Pune Symbiosis Explainable AI XAI"
+  },
+  {
+      "page": "Keynotes",
+      "url": "keynote.html",
+      "title": "Keynote Speaker: Prof. Jagdish Chand Bansal",
+      "category": "Programs",
+      "text": "Prof. Jagdish Chand Bansal — Professor, Faculty of Mathematical Sciences, and Dean (Research and Development), South Asian University, New Delhi, India; Visiting Professor, Liverpool Hope University, UK. Talk: Drone Swarm: Concept, Challenges and Applications.",
+      "keywords": "Jagdish Chand Bansal Keynote Speaker Drone Swarm Swarm Intelligence South Asian University Optimization"
+  },
+  {
+      "page": "Keynotes",
+      "url": "keynote.html",
+      "title": "Keynote Speaker: Prof. Vetrimurugan Elumalai",
+      "category": "Programs",
+      "text": "Prof. Vetrimurugan Elumalai — Professor / South African National Chair of Hydrology, University of Zululand, South Africa. Talk: AI-Driven Medical Hydrology: Machine Learning and Probabilistic Simulations to Assess Human Health Risks Due to Metal Exposure in Water.",
+      "keywords": "Vetrimurugan Elumalai Keynote Speaker Medical Hydrology South Africa University of Zululand SARChI Machine Learning Health Risk"
+  },
+  {
+      "page": "Keynotes",
+      "url": "keynote.html",
+      "title": "Keynote Speaker: Dr. I. Balakrishna",
+      "category": "Programs",
+      "text": "Dr. I. Balakrishna, SMIEEE & AP-S, SEMCEI — Joint Director / Scientist (Group-A), Electronic Design Center (R&D), MeitY, Government of India; Special Secretary, Governor of Tamilnadu. Talk: Artificial Intelligence in Healthcare: India's Digital Innovation Journey, Opportunities and Future Directions.",
+      "keywords": "I. Balakrishna Balakrishna Keynote Speaker MeitY Government of India Digital Innovation Healthcare AI Ashoka Awardee"
   },
   {
     "page": "Home",
